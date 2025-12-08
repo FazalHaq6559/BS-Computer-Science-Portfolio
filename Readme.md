@@ -131,8 +131,6 @@ Includes volunteer work, certificates, and activities reflecting:
 
 ---
 
-## 📄 **Transcript**
-My official **BSCS Transcript** is included for academic transparency.
 
 ---
 
