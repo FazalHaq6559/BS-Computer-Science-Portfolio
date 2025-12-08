@@ -1,7 +1,7 @@
 # 🎓 BS Computer Science — Academic & Professional Portfolio (Europass-Aligned)
 
 This repository presents my complete **BS Computer Science academic and professional portfolio**, aligned with the **Europass CV format**.  
-It includes coursework, projects, internships, certifications, community engagement, and skills relevant to **Master’s programs in Data Science, Artificial Intelligence, and Machine Learning** in Europe.
+It includes coursework, projects, internships, certifications, community engagement, and skills relevant to **Master’s programs in Data Science, Artificial Intelligence, and Machine Learning**.
 
 ---
 
