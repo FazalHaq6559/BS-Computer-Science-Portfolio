@@ -30,7 +30,7 @@ Actively pursuing admission into competitive **European Master’s programs** in
 ### Programming  
 - Python  
 - SQL  
-- JavaScript (optional if used)  
+- JavaScript
 
 ### Tools & Technologies  
 - NumPy, Pandas, Matplotlib  
@@ -57,7 +57,6 @@ This section includes detailed folders for each internship:
 These experiences strengthened my skills in:
 - Data analysis  
 - Research  
-- Software development  
 - Professional communication  
 
 ---
